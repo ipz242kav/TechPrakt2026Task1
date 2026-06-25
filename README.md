@@ -1,16 +1,60 @@
-# React + Vite
+# \# Технологічна практика — Завдання 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 
 
-Currently, two official plugins are available:
+# Виконання роботи передбачає вивчення прийомів роботи з системою контролю версій \*\*Git\*\*:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# 
 
-## React Compiler
+# \- створення віддаленого репозиторію;
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# \- клонування віддаленого репозиторію;
 
-## Expanding the Oxlint configuration
+# \- виконання комітів;
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+# \- створення гілок та перемикання між ними;
+
+# \- аутентифікація на GitHub через \*\*SSH\*\*;
+
+# \- вивантаження локального репозиторію на GitHub.
+
+# 
+
+# \## У практичній роботі №1 було:
+
+# 
+
+# 1\. створено локальний репозиторій
+
+# 2\. створено віддалений репозиторій на GitHub
+
+# 3\. зроблено коміти у локальному репозиторії
+
+# 4\. вивантажено усі коміти з локального у віддалений репозиторій
+
+# 
+
+# \## Використані команди Git
+
+# 
+
+# \- `git init`
+
+# \- `git status`
+
+# \- `git add`
+
+# \- `git commit`
+
+# \- `git remote add`
+
+# \- `git push`
+
+# \- `git pull`
+
+# \- `git branch`
+
+# 
+
+# \*\*Виконав:\*\* Комонюк Андрій your project.
+
